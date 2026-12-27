@@ -1,83 +1,71 @@
-# Hi there, I'm David 👋
+# Hi, I'm David J 👋
 
-### Google-Certified IT Support Specialist & Systems Integrator
+**IT Support Specialist | Desktop Support · Active Directory · Networking · Cloud Operations**
 
-Google-certified and basic Cisco-trained IT Support Specialist. Systems integrator with practical experience deploying virtualized enterprise networks, managing identity environments, and integrating cloud architectures.
+Cape Town, South Africa · [Connect with me on LinkedIn](https://www.linkedin.com/in/akpojotor-j-0024b812/)
 
----
+I enjoy solving technical problems, but I believe the real value of IT support is getting people back to work securely and reliably. I am a Google-certified IT support specialist building hands-on experience through realistic service desk simulations, enterprise home labs and operating a web application.
 
-&gt; **Portfolio Note**
-&gt;
-&gt; The projects in this portfolio are designed to **simulate the real workflows of an IT Support Specialist and Systems Integrator working in enterprise environments**.
-&gt;
-&gt; Each project focuses on practical tasks such as deploying virtualized infrastructure, managing directory services, integrating cloud platforms, and enforcing security best practices — demonstrating how I design, build, and support systems end-to-end.
+I am interested in IT Support, Help Desk (L1), Desktop Support and junior Systems Administration opportunities.
 
----
+## Practical evidence at a glance
 
-## 🚀 Featured Projects
+| Service desk simulations | Faults recorded | Career points | AD home lab |
+| :---: | :---: | :---: | :---: |
+| **31 completed** | **0** | **1,149** | **15 accounts provisioned** |
 
-### 🆕 Latest
+*SysDesks training results recorded 27 December 2026. Home lab and simulation projects are not employment experience. Maskd is my independent application project.*
 
-| Project | Proof | Purpose | Stack | Status |
-| --- | --- | --- | --- | --- |
-| **[Enterprise Windows Server 2022 Home Lab](https://github.com/Adavidj12/Basic-Employee-Onboarding-AD-RBAC-.git)** | Documentation, Screenshots, Video | Built a fully virtualized enterprise sandbox: Domain Controller with DNS/DHCP, OU design, GPO deployment following Least Privilege (RBAC), and cross-platform admin via Windows. | Windows Server 2022 · VirtualBox · Active Directory · GPOs · Home Lab | ✅ Completed |
+## Featured projects
 
-### ✅ Completed
+### 1. [Active Directory & Role-Based Access Control](https://github.com/Adavidj12/Basic-Employee-Onboarding-AD-RBAC-)
+**Enterprise home lab · Windows Server · AD DS · RBAC · VirtualBox**
 
-| Project | Proof | Purpose | Stack | Status |
-| --- | --- | --- | --- | --- |
-| **[Full-Stack Cloud Infrastructure & AI SaaS Platform](https://github.com/Adavidj12/maskd-ai-cloud-architecture.git)** | 🌐 Live Production Website | Architected a multi-cloud SaaS platform: Vercel/Render deployment pipeline, Decart Lucy 2.1 AI API integration, Clerk MFA authentication, Supabase with PostgreSQL RLS, UptimeRobot monitoring, and a Blockonomics crypto payment gateway with webhook idempotency. | Vercel · Render · Clerk · Supabase · PostgreSQL RLS · UptimeRobot · Blockonomics | ✅ Completed |
+Built a fictional organization's directory infrastructure, designed departmental organizational units and role-based security groups, and provisioned 15 user accounts. Documented an access incident involving incorrect OU placement and missing group membership, including root-cause analysis and resolution.
 
-| Project | Proof | Purpose | Stack | Status |
-| --- | --- | --- | --- | --- |
-| **[macOS High Sierra on VirtualBox (Windows Host)](https://github.com/Adavidj12/macOS-High-Sierra-on-VirtualBox-Windows-Host-)** | Screenshots Only (8-step journey) | Documented a full troubleshooting build of a working macOS 10.13.6 VM on a Windows host: bypassed "End RandomSeed" kernel freezes via CPU-profile spoofing, resolved missing-disk errors with SATA controller config, disabled Hyper-V conflicts, and automated setup with VBoxManage scripts. | VirtualBox · VBoxManage CLI · macOS High Sierra · Disk Utility · Windows 11 | ✅ Completed |
+**Evidence:** project documentation, screenshots, incident report and video walkthrough.
 
-### 🔨 In Progress
+### 2. [IT Support & Troubleshooting Portfolio](https://github.com/Adavidj12/it-support-lab-portfolio)
+**31 completed hands-on SysDesks simulations · Windows · Networking · Security · Help Desk**
 
-| Project | Proof | Purpose | Stack | Status |
-| --- | --- | --- | --- | --- |
-| **[Project Name](repo-link)** | — | What you're building. | Tools | 🟡 In Progress |
+Resolved and documented practical service desk scenarios with zero recorded faults. The portfolio includes employee onboarding, application and connectivity issues, selective file recovery and browser security.
 
-### 📋 Queued
+**Evidence:** 31-case index, four selected case studies, training results and certificates earned.
 
-| Project | Purpose | Stack | Status |
-| --- | --- | --- | --- |
-| **Help Desk Ticketing System (osTicket)** | Deploy and configure a full ticketing lifecycle with SLAs to demonstrate service desk operations. | osTicket · Windows Server | ⏳ Queued |
-| **Network Security & Traffic Analysis** | Analyze traffic between Azure VMs using NSGs and Wireshark to diagnose network protocols. | Azure · Wireshark · NSGs | ⏳ Queued |
+### 3. [Maskd — Cloud Infrastructure & Operations](https://github.com/Adavidj12/maskd-ai-cloud-architecture)
+**Independent web app · Cloudflare Pages · Render · Clerk · Supabase/PostgreSQL**
 
----
+An application infrastructure case study covering deployment, authentication, database access controls, payment webhook handling and operational troubleshooting. The web application migrated from Vercel to Cloudflare; the backend runs on Render. The migration preserved existing customer identities and balances. Paid AI generation and checkout are currently paused pending provider verification.
 
-## 🛠️ Technical Toolkit
+**Evidence:** architecture case study and historical dashboard screenshots (not public production source code).
 
-- **Operating Systems:** Windows 10/11, Windows Server 2022/2025, Linux CLI (Ubuntu/Fedora)
-- **Enterprise Platforms:** Active Directory (ADUC), Group Policy Management (GPOs), Identity & Access Management (Clerk)
-- **Cloud & Virtualization:** Oracle VirtualBox, Supabase, Vercel, Render
-- **Infrastructure Tools:** UptimeRobot, Webhook Configurations, Environment Variable Management
-- **Networking & Diagnostics:** TCP/IP, DNS, DHCP, Cisco Packet Tracer, Network Troubleshooting
-- **Hardware & Helpdesk:** PC Diagnostics, Component Upgrades, OS Deployment, Ticket Management
+### 4. [Virtualization & Technical Troubleshooting](https://github.com/Adavidj12/macOS-High-Sierra-on-VirtualBox-Windows-Host-)
+**Historical home lab · VirtualBox · Windows host · Virtual storage**
 
----
+Documented an eight-stage virtualization troubleshooting exercise, from boot and storage configuration problems to a working guest desktop. This legacy lab demonstrates troubleshooting methodology rather than a recommended current production configuration.
 
-## 📜 Certifications
+**Evidence:** screenshots and troubleshooting notes.
 
-**Earned**
+## Technical toolkit
 
-- Google IT Support Professional Certificate – Coursera
-- Introduction to Networking – Cisco Networking Academy
-- Introduction to Cybersecurity – Cisco Networking Academy
+| Area | Technologies and skills |
+| --- | --- |
+| End-user support | Windows 10/11, user account support, application and device troubleshooting, printer support, file recovery |
+| Identity & systems | Windows Server, Active Directory, organizational units, group membership, RBAC, least privilege, Group Policy concepts |
+| Networking | TCP/IP, DNS, DHCP, Wi-Fi, connectivity troubleshooting, Cisco Packet Tracer |
+| Security | Phishing recognition, browser security, authentication, access control, incident escalation |
+| Cloud & virtualization | VirtualBox, Linux CLI, Cloudflare Pages, Render, Supabase/PostgreSQL, Clerk, monitoring and webhooks |
+| Service desk | Incident triage, scope assessment, documentation, validation and user communication |
 
-**In Progress**
+## Certifications and completed training
 
-- *(e.g., CompTIA A+/Network+, Azure Fundamentals AZ-900)*
+- **Google IT Support Professional Certificate** — Coursera
+- **Introduction to Networking** — Cisco Networking Academy
+- **Introduction to Cybersecurity** — Cisco Networking Academy
+- **First Response** and **Help Desk Professional** — SysDesks simulation training certificates
 
-**Queued**
+## What I'm working towards
 
-- *(badges or list future certifications here)*
+I am continuing my desktop support practice and plan to add a service desk ticketing lab and a network traffic analysis lab. I want every project to show the problem, my approach, the evidence and the outcome, not just the tools I used.
 
----
-
-## 📧 Connect with Me
-
-- 💼 **LinkedIn:** linkedin.com/in/akpojotor-j-0024b8127
-- ✉️ **Email:** davidajohn12@gmail.com
-- 📍 **Cape Town, South Africa** — stable fiber + mini-UPS backup for uninterrupted remote work
+[LinkedIn](https://www.linkedin.com/in/akpojotor-j-0024b812/) · [All repositories](https://github.com/Adavidj12?tab=repositories)
